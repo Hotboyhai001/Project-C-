@@ -36,6 +36,6 @@ Học xong 8 bài này (khoảng 2–3 buổi) là đọc được code Simple B
 2. Chạy nó.
 3. **Sửa thử**: đổi số, cố tình viết sai để xem Go báo lỗi gì.
 
-Muốn học thêm thì xem bản hướng dẫn chính thức có tiếng Việt: https://go.dev/tour
+Muốn học thêm thì làm bài tập tương tác trên trang chính thức (tiếng Anh): https://go.dev/tour
 
 Xong thì quay lại `../simplebank/README.md`.
